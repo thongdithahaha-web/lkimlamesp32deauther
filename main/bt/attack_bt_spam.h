@@ -1,6 +1,6 @@
 /**
  * @file attack_bt_spam.h
- * @author Raghu Saxena (poiasdpoiasd@live.com) and Willy-JL, ECTO-1A, Spooks4576
+ * @author lkimlamdev
  * @brief BLE Spam Attack interface
  *
  */

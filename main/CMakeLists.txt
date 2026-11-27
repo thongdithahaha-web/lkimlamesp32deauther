@@ -12,7 +12,7 @@ idf_component_register(
         "wifi/attack_beacon_spam.c"
         "bt/bt_payload_attack.cpp"
         "bt/attack_bt_spam.c"
-        "display/hydra_ssd1306_display.c"
+        "display/lkimlamdev_display.c"
         "utils/management_helper.c"
         "utils/wifi_pass_verifier.c"
     INCLUDE_DIRS

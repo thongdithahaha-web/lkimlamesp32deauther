@@ -1,6 +1,6 @@
 /**
  * @file attack.c
- * @author risinek (risinek@gmail.com), SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  *
@@ -36,7 +36,7 @@
 #include "attack_method.h"
 #include "attack_beacon_spam.h"
 #include "attack_bt_spam.h"
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 
 #define ATTACK_STATUS_LED_GPIO 2 
 
@@ -74,7 +74,7 @@ void attack_update_status(attack_state_t state) {
         if (esp_timer_is_active(attack_timeout_handle)) {
             esp_timer_stop(attack_timeout_handle);
         }
-        hydra_display_set_attack_timeout(0);
+        lkimlamdev_display_set_attack_timeout(0);
         attack_set_led(false);
     }
 }
@@ -175,7 +175,7 @@ static void attack_request_handler(void *args, esp_event_base_t event_base, int3
         ESP_ERROR_CHECK(esp_timer_start_once(attack_timeout_handle, (uint64_t)attack_config.timeout * 1000000));
     }
 
-    hydra_display_set_attack_timeout(attack_config.timeout > 0 ? attack_config.timeout : 0);
+    lkimlamdev_display_set_attack_timeout(attack_config.timeout > 0 ? attack_config.timeout : 0);
 
 
     switch (attack_config.type) {
@@ -260,7 +260,7 @@ static void attack_reset_handler(void *args, esp_event_base_t event_base, int32_
     attack_status.content_size = 0;
     attack_status.type = -1;
     attack_status.state = READY;
-    hydra_display_set_attack_timeout(0);
+    lkimlamdev_display_set_attack_timeout(0);
     attack_set_led(false);
 }
 

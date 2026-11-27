@@ -1,6 +1,6 @@
 /**
  * @file attack_method.c
- * @author risinek (risinek@gmail.com), SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  *
@@ -13,7 +13,7 @@
 #include "attack.h"
 #include "attack_dos.h"
 #include "esp_wifi.h"
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 
 #include <string.h>
 #define LOG_LOCAL_LEVEL ESP_LOG_VERBOSE

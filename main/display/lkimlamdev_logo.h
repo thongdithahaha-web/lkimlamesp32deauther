@@ -1,22 +1,22 @@
 /**
- * @file hydra_logo.h
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @file lkimlamdev_logo.h
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  *
- * @brief Hydra logo bitmap made using https://javl.github.io/image2cpp
+ * @brief lkimlamdev logo bitmap made using https://javl.github.io/image2cpp
  *
  * All u8g2 fonts: https://github.com/olikraus/u8g2/wiki/fntlistall
  */
 
 
-#ifndef HYDRA_LOGO_H
-#define HYDRA_LOGO_H
+#ifndef LKIMLAMDEV_LOGO_H
+#define LKIMLAMDEV_LOGO_H
 
 #include "u8g2.h"
 
 
-static const unsigned char epd_bitmap_hydra_logo[] = {
+static const unsigned char epd_bitmap_lkimlamdev_logo[] = {
     0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
     0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
     0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,

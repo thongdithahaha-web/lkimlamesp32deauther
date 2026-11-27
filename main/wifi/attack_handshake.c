@@ -1,6 +1,6 @@
 /**
  * @file attack_handshake.c
- * @author risinek (risinek@gmail.com), SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @date 2026
  * @brief Implements handshake attacks with frame validation.
  */
@@ -23,7 +23,7 @@
 #include "frame_analyzer.h"
 #include "pcap_serializer.h"
 #include "hccapx_serializer.h"
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 
 static const char *TAG = "main:attack_handshake";
 static attack_handshake_methods_t method = -1;

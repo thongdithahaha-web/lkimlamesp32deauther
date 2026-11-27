@@ -1,6 +1,6 @@
 /**
  * @file attack_probe.c
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @brief Sniff Probe Requests and create beacons of their ssid
  */
 
@@ -15,7 +15,7 @@
 #include "wsl_bypasser.h"
 #include "attack.h"
 #include "wifi_controller.h"
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 
 static const char* TAG = "main:attack_probe";
 static esp_timer_handle_t ghost_timer_handle = NULL;

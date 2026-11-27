@@ -1,0 +1,17 @@
+{
+  "name": "lkimlamdev ESP32 Firmware",
+  "version": "1.0.0",
+  "home_assistant_domain": "lkimlamdev",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        { "path": "bootloader.bin", "offset": 4096 },
+        { "path": "partition-table.bin", "offset": 32768 },
+        { "path": "lkimlamdev.bin", "offset": 65536 },
+        { "path": "storage.bin", "offset": 1638400 }
+      ]
+    }
+  ]
+}

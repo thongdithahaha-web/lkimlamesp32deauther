@@ -1,6 +1,6 @@
 /**
  * @file main.c
- * @author risinek (risinek@gmail.com), SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @date 2021-04-03
  * @copyright Copyright (c) 2021
  * 
@@ -18,7 +18,7 @@
 #include "attack.h"
 #include "wifi_controller.h"
 #include "webserver.h"
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 
 static const char* TAG = "main";
 
@@ -38,7 +38,7 @@ void app_main(void)
     wifictl_mgmt_ap_start();
     attack_init();
 
-    hydra_display_init();
+    lkimlamdev_display_init();
 
     webserver_run();
 

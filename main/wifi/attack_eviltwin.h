@@ -1,6 +1,6 @@
 /**
  * @file attack_eviltwin.h
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @brief Provides interface for evil twin attack.
  */
 

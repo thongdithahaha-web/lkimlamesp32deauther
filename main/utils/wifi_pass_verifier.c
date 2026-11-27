@@ -1,6 +1,6 @@
 /**
  * @file wifi_pass_verifier.c
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  */

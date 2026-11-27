@@ -1,17 +1,17 @@
 /**
- * @file hydra_ssd1306_display.h
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @file lkimlamdev_display.h
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  *
- * @brief Hydra Attack timeout or logging via SSD1306 display for user interface (optional)
+ * @brief lkimlamdev Attack timeout or logging via SSD1306 display for user interface (optional)
  *
  * All u8g2 fonts: https://github.com/olikraus/u8g2/wiki/fntlistall
  */
 
 
-#ifndef HYDRA_LCD_DISPLAY_H
-#define HYDRA_LCD_DISPLAY_H
+#ifndef LKIMLAMDEV_DISPLAY_H
+#define LKIMLAMDEV_DISPLAY_H
 
 #include <stdbool.h>
 
@@ -30,13 +30,13 @@ typedef enum {
 } oled_row_t;
 
 
-void hydra_display_init(void);
+void lkimlamdev_display_init(void);
 
 /**
  * @brief Set an attack timeout for the countdown display.
  * @param timeout_sec Duration 
  */
-void hydra_display_set_attack_timeout(int timeout_sec);
+void lkimlamdev_display_set_attack_timeout(int timeout_sec);
 
 /**
  * @brief Show a temporary popup on the OLED and log to serial.

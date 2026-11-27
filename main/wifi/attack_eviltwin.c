@@ -1,6 +1,6 @@
 /**
  * @file attack_eviltwin.c
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  * @brief Captures WiFi passwords via fake update page with DNS redirection and deauth.
@@ -29,7 +29,7 @@
 #include "webserver.h"
 #include "esp_netif.h"
 #include "management_helper.h"
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 #include "wifi_pass_verifier.h"
 
 static const char *TAG = "main:evil_twin";

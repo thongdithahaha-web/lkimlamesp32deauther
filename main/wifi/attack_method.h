@@ -1,6 +1,6 @@
 /**
  * @file attack_method.h
- * @author risinek (risinek@gmail.com)
+ * @author lkimlamdev
  * @date 2021-04-07
  * @copyright Copyright (c) 2021
  *

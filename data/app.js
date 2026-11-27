@@ -49,13 +49,13 @@ window.onload = function () {
     /* Never let a localStorage SecurityError kill the whole boot sequence —
      * that was why the Continue button stayed greyed out on some webviews. */
     var savedTheme = "dark";
-    try { savedTheme = localStorage.getItem("hydra_theme") || "dark"; } catch (e) {}
+    try { savedTheme = localStorage.getItem("lkimlamdev_theme") || "dark"; } catch (e) {}
     document.documentElement.setAttribute("data-theme", savedTheme);
 
     attachRippleToAll();
 
     var accepted = false;
-    try { accepted = localStorage.getItem("hydra_disclaimer_v1") === "accepted"; } catch (e) {}
+    try { accepted = localStorage.getItem("lkimlamdev_disclaimer_v1") === "accepted"; } catch (e) {}
 
     /* Wire the checkbox/button FIRST, independent of storage state.
      * 'click' is a fallback because some embedded webviews never fire 'change'. */
@@ -87,7 +87,7 @@ function dismissBootInstant() {
 }
 
 function dismissDisclaimer() {
-    try { localStorage.setItem("hydra_disclaimer_v1", "accepted"); } catch (e) {}
+    try { localStorage.setItem("lkimlamdev_disclaimer_v1", "accepted"); } catch (e) {}
     document.getElementById("disclaimer-overlay").style.display = "none";
     init();
 }
@@ -103,7 +103,7 @@ function toggleTheme() {
     var html  = document.documentElement;
     var theme = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
     html.setAttribute("data-theme", theme);
-    try { localStorage.setItem("hydra_theme", theme); } catch (e) {}
+    try { localStorage.setItem("lkimlamdev_theme", theme); } catch (e) {}
 }
 
 /* ── Ripple effect ───────────────────────────────── */
@@ -1106,7 +1106,7 @@ function startBackgroundFx() {
     var log    = document.getElementById("boot-log");
     if (splash) {
         var bootLines = [
-            "HYDRA-ESP BIOS v1.1.3",
+            "lkimlamdev BIOS v1.0.0",
             "> mounting /dev/radio ......... OK",
             "> loading attack modules ...... OK",
             "> checking authorisation .... YOU",

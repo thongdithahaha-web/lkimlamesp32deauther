@@ -1,17 +1,17 @@
 /**
- * @file hydra_ssd1306_display.c
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @file lkimlamdev_display.c
+ * @author lkimlamdev
  * @date 8-5-2026
  * @copyright Copyright (c) 2026
  *
- * @brief Hydra Attack timeout or logging via SSD1306 display for user interface (optional)
+ * @brief lkimlamdev Attack timeout or logging via SSD1306 display for user interface (optional)
  *
  * All u8g2 fonts: https://github.com/olikraus/u8g2/wiki/fntlistall
  */
 
-#include "hydra_ssd1306_display.h"
+#include "lkimlamdev_display.h"
 #include "attack.h"
-#include "hydra_logo.h"
+#include "lkimlamdev_logo.h"
 
 #include "esp_wifi.h"
 #include "esp_log.h"
@@ -30,7 +30,7 @@
 #include <stdbool.h>
 
 
-static const char *TAG = "hydra_display";
+static const char *TAG = "lkimlamdev_display";
 
 static u8g2_t      u8g2;
 static bool        display_enabled   = false;
@@ -242,10 +242,10 @@ static void draw_popup(void)
 
 static void draw_logo(void)
 {
-    u8g2_DrawXBM(&u8g2, 0, 0, OLED_WIDTH, OLED_HEIGHT, epd_bitmap_hydra_logo);
+    u8g2_DrawXBM(&u8g2, 0, 0, OLED_WIDTH, OLED_HEIGHT, epd_bitmap_lkimlamdev_logo);
 }
 
-static void hydra_display_task(void *pvParameters)
+static void lkimlamdev_display_task(void *pvParameters)
 {
     (void)pvParameters;
     int matrix_frame = 0;
@@ -305,7 +305,7 @@ static void boot_animation(void)
 {
 
     u8g2_ClearBuffer(&u8g2);
-    u8g2_DrawXBM(&u8g2, 0, 0, OLED_WIDTH, OLED_HEIGHT, epd_bitmap_hydra_logo);
+    u8g2_DrawXBM(&u8g2, 0, 0, OLED_WIDTH, OLED_HEIGHT, epd_bitmap_lkimlamdev_logo);
 
     u8g2_SendBuffer(&u8g2);
     vTaskDelay(pdMS_TO_TICKS(4000));
@@ -320,7 +320,7 @@ static void boot_animation(void)
 }
 
 
-void hydra_display_init(void)
+void lkimlamdev_display_init(void)
 {
     ESP_LOGI(TAG, "Scanning for SSD1306 OLED...");
 
@@ -360,8 +360,8 @@ void hydra_display_init(void)
     boot_animation();
 
     xTaskCreate(
-        hydra_display_task,
-        "hydra_display_task",
+        lkimlamdev_display_task,
+        "lkimlamdev_display_task",
         4096,                 
         NULL,
         5,
@@ -371,7 +371,7 @@ void hydra_display_init(void)
 
 
 
-void hydra_display_set_attack_timeout(int timeout_sec)
+void lkimlamdev_display_set_attack_timeout(int timeout_sec)
 {
     current_timeout = timeout_sec;
     elapsed_seconds = 0;

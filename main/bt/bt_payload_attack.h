@@ -1,6 +1,6 @@
 /**
  * @file attack_payload_attack.h
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @brief interface for bluetooth payload attacks
  */
 

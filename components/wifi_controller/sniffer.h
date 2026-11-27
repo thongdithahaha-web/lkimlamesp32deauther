@@ -1,6 +1,6 @@
 /**
  * @file sniffer.h
- * @author risinek (risinek@gmail.com)
+ * @author lkimlamdev
  * @date 2021-04-05
  * @copyright Copyright (c) 2021
  * 

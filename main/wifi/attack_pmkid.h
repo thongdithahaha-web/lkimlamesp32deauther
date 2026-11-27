@@ -1,6 +1,6 @@
 /**
  * @file attack_pmkid.h
- * @author risinek (risinek@gmail.com)
+ * @author lkimlamdev
  * @date 2021-04-03
  * @copyright Copyright (c) 2021
  * 

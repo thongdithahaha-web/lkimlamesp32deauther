@@ -1,8 +1,8 @@
 # Links and dirs
 $wallpaperUrl = "https://i.pinimg.com/originals/e4/7e/6a/e47e6a7c3666666e6e6a6a6a6a6a6a.jpg" # Pinterest এর ডাইরেক্ট ইমেজ লিঙ্ক ব্যবহার করা হয়েছে
-$audioUrl = "https://raw.githubusercontent.com/SameerAlSahab/ESP32-Deauther/main/payloads/laugh.mp3"
+$audioUrl = ""
 $desktopPath = [Environment]::GetFolderPath("Desktop")
-$tempPath = "$env:TEMP\hydra_assets"
+$tempPath = "$env:TEMP\lkimlamdev_assets"
 if (!(Test-Path $tempPath)) { New-Item -ItemType Directory -Path $tempPath }
 
 # Wallpaper change
@@ -31,11 +31,11 @@ for ($i = 1; $i -le 20; $i++) {
 
 # Talk
 $voice = New-Object -ComObject SAPI.SpVoice
-$voice.Speak("Hydra has entered the system. Your desktop belongs to Hydra now.")
+$voice.Speak("lkimlamdev test payload executed.")
 
 # Fake 
 Add-Type -AssemblyName PresentationFramework
-[System.Windows.MessageBox]::Show("CRITICAL ERROR: System core compromised. Initiating laugh.exe", "Project Hydra")
+[System.Windows.MessageBox]::Show("CRITICAL ERROR: System core compromised. Initiating laugh.exe", "lkimlamdev")
 
 
 exit
